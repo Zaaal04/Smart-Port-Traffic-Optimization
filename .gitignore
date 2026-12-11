@@ -1,0 +1,33 @@
+# Environments and generated files
+.venv/
+.venv-module3/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Runtime assets: distribute runtime-assets.zip through a GitHub Release.
+runtime-assets.zip
+datasets/
+module1/outputs/
+module2/outputs/
+module3/models/
+module3/outputs/
+module3/runtime/
+module4/outputs/
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.sqlite
+*.sqlite3
+*.db
+
+# Personal documents and development material do not belong in this repository.
+development/
+tmp/
+*.pdf

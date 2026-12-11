@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "checks": [
+    "exactly one Python implementation per module",
+    "benchmark completed and both execution audits passed",
+    "121 original review images and 151 preserved candidates available",
+    "dashboard rendered without application exceptions",
+    "runtime assets excluded from ordinary Git commits"
+  ],
+  "source_sha256": {
+    "module1/module1.py": "3d0d81d2e5360183310a7356cc6738646efe93a64f7d6e0812193e2f5ffc80f7",
+    "module2/module2.py": "691c89ec89e7604eba2b997b6db29395a7c943e8c99c4bd731db4a26309e88dc",
+    "module3/module3.py": "431bfce64b313e3228c97edc0702d380089ed2673b46a2968447c4c20d6e2d98",
+    "module4/module4.py": "bab8509146fa10afcdd06b36744c7939d3670e893e60743b85d2133831c02589"
+  },
+  "runtime_assets": "See runtime-assets.json; attach runtime-assets.zip to a GitHub Release",
+  "accuracy_claims": "No new model-accuracy evaluation performed during packaging"
+}

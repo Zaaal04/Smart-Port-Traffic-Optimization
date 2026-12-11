@@ -1,0 +1,8 @@
+{
+  "file": "runtime-assets.zip",
+  "sha256": "59b143e3a61aef9a99704cbc6af7bf5855f94bde35b40f37aa14a2d9e1f3a908",
+  "bytes": 606372577,
+  "purpose": "Pretrained weights, original review images, preserved predictions, simulation scenarios and supporting runtime data",
+  "restore": "python -m zipfile -e runtime-assets.zip .",
+  "source_code_embedded": false
+}
